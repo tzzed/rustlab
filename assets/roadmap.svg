@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 920" width="960" height="920" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">rustlab learning roadmap</title>
+<desc id="d">Five stages in order: Rust foundations, async Rust, low-level concurrency, capstone, going further.</desc>
+<rect width="960" height="920" rx="16" fill="#12171e"/>
+<text x="36" y="52" font-size="30" font-weight="700" fill="#f4f1ec">Rust learning roadmap</text>
+<text x="36" y="82" font-size="15" fill="#b4bfcc">Follow the stages from top to bottom.</text>
+<rect x="776" y="66" width="16" height="16" rx="4" fill="#a8431d"/><text x="800" y="79" font-size="14" fill="#f4f1ec">Key Book chapter</text>
+<path d="M56 152V800" stroke="#d9622f" stroke-width="3"/>
+<rect x="96" y="118" width="832" height="202" rx="12" fill="#1c232d" stroke="#364150"/>
+<text x="120" y="151" font-size="20" font-weight="700" fill="#f4f1ec">Rust foundations</text><text x="120" y="174" font-size="14" fill="#b4bfcc">The Rust Book + Rustlings</text>
+<text x="904" y="151" text-anchor="end" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#f2a375">rustlab book 4  |  rustlab ex</text>
+<rect x="120" y="190" width="256" height="32" rx="6" fill="#2a3441"/><text x="132" y="211" font-size="14" fill="#ffffff">Ch. 1-3: Basics</text>
+<rect x="384" y="190" width="256" height="32" rx="6" fill="#a8431d"/><text x="396" y="211" font-size="14" font-weight="600" fill="#ffffff">Ch. 4: Ownership</text>
+<rect x="648" y="190" width="256" height="32" rx="6" fill="#2a3441"/><text x="660" y="211" font-size="14" fill="#ffffff">Ch. 5-9: Structs to errors</text>
+<rect x="120" y="230" width="256" height="32" rx="6" fill="#a8431d"/><text x="132" y="251" font-size="14" font-weight="600" fill="#ffffff">Ch. 10: Traits, lifetimes</text>
+<rect x="384" y="230" width="256" height="32" rx="6" fill="#2a3441"/><text x="396" y="251" font-size="14" fill="#ffffff">Ch. 11-14: Tests, iterators</text>
+<rect x="648" y="230" width="256" height="32" rx="6" fill="#a8431d"/><text x="660" y="251" font-size="14" font-weight="600" fill="#ffffff">Ch. 15: Smart pointers</text>
+<rect x="120" y="270" width="256" height="32" rx="6" fill="#a8431d"/><text x="132" y="291" font-size="14" font-weight="600" fill="#ffffff">Ch. 16: Concurrency</text>
+<rect x="384" y="270" width="256" height="32" rx="6" fill="#2a3441"/><text x="396" y="291" font-size="14" fill="#ffffff">Ch. 17-21: Async to final project</text>
+<rect x="648" y="270" width="256" height="32" rx="6" fill="#2a3441"/><text x="660" y="291" font-size="14" fill="#ffffff">Rustlings: All exercises</text>
+<rect x="96" y="340" width="832" height="122" rx="12" fill="#1c232d" stroke="#364150"/>
+<text x="120" y="373" font-size="20" font-weight="700" fill="#f4f1ec">Async Rust</text><text x="120" y="396" font-size="14" fill="#b4bfcc">Tokio tutorial + mini-redis</text>
+<text x="904" y="373" text-anchor="end" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#f2a375">rustlab tokio</text>
+<rect x="120" y="412" width="256" height="32" rx="6" fill="#2a3441"/><text x="132" y="433" font-size="14" fill="#ffffff">Tokio: Setup to streams</text>
+<rect x="384" y="412" width="256" height="32" rx="6" fill="#2a3441"/><text x="396" y="433" font-size="14" fill="#ffffff">mini-redis: Read the source</text>
+<rect x="96" y="482" width="832" height="122" rx="12" fill="#1c232d" stroke="#364150"/>
+<text x="120" y="515" font-size="20" font-weight="700" fill="#f4f1ec">Low-level concurrency</text><text x="120" y="538" font-size="14" fill="#b4bfcc">Rust Atomics and Locks, by Mara Bos</text>
+<text x="904" y="515" text-anchor="end" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#f2a375">rustlab atomics</text>
+<rect x="120" y="554" width="256" height="32" rx="6" fill="#2a3441"/><text x="132" y="575" font-size="14" fill="#ffffff">Ch. 1-4: Atomics, ordering</text>
+<rect x="384" y="554" width="256" height="32" rx="6" fill="#2a3441"/><text x="396" y="575" font-size="14" fill="#ffffff">Ch. 5-7: Channels, Arc, CPUs</text>
+<rect x="648" y="554" width="256" height="32" rx="6" fill="#2a3441"/><text x="660" y="575" font-size="14" fill="#ffffff">Ch. 8-10: OS primitives, locks</text>
+<rect x="96" y="624" width="832" height="122" rx="12" fill="#1c232d" stroke="#364150"/>
+<text x="120" y="657" font-size="20" font-weight="700" fill="#f4f1ec">Capstone</text><text x="120" y="680" font-size="14" fill="#b4bfcc">Build something real</text>
+<text x="904" y="657" text-anchor="end" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#f2a375">rustlab new &lt;name&gt;</text>
+<rect x="120" y="696" width="256" height="32" rx="6" fill="#2a3441"/><text x="132" y="717" font-size="14" fill="#ffffff">A project of your choice</text>
+<rect x="96" y="766" width="832" height="122" rx="12" fill="#1c232d" stroke="#364150"/>
+<text x="120" y="799" font-size="20" font-weight="700" fill="#f4f1ec">Going further</text><text x="120" y="822" font-size="14" fill="#b4bfcc">Rust for Rustaceans, by Jon Gjengset</text>
+<text x="904" y="799" text-anchor="end" font-size="14" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#f2a375">rustlab done rustaceans</text>
+<rect x="120" y="838" width="256" height="32" rx="6" fill="#2a3441"/><text x="132" y="859" font-size="14" fill="#ffffff">Advanced idioms (paid book)</text>
+<circle cx="56" cy="152" r="20" fill="#d9622f" stroke="#12171e" stroke-width="5"/><text x="56" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#12171e">1</text><circle cx="56" cy="374" r="20" fill="#d9622f" stroke="#12171e" stroke-width="5"/><text x="56" y="380" text-anchor="middle" font-size="17" font-weight="700" fill="#12171e">2</text><circle cx="56" cy="516" r="20" fill="#d9622f" stroke="#12171e" stroke-width="5"/><text x="56" y="522" text-anchor="middle" font-size="17" font-weight="700" fill="#12171e">3</text><circle cx="56" cy="658" r="20" fill="#d9622f" stroke="#12171e" stroke-width="5"/><text x="56" y="664" text-anchor="middle" font-size="17" font-weight="700" fill="#12171e">4</text><circle cx="56" cy="800" r="20" fill="#d9622f" stroke="#12171e" stroke-width="5"/><text x="56" y="806" text-anchor="middle" font-size="17" font-weight="700" fill="#12171e">5</text>
+</svg>

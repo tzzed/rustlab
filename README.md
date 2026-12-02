@@ -2,6 +2,10 @@
 
 Local-first Rust learning workspace, driven by a small CLI and Claude Code as a tutor.
 
+## Roadmap
+
+![Rust learning roadmap: Rust foundations, async Rust, low-level concurrency, capstone, going further](assets/roadmap.svg)
+
 ## Quick start
 
 ```bash
