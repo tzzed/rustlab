@@ -45,8 +45,8 @@ books/             Locally built books, e.g. the Tokio tutorial (ignored)
 2. Tokio tutorial (`bin/rustlab tokio`) building on mini-redis
    (`bin/rustlab tokio server`).
 3. Rust Atomics and Locks (Mara Bos) — examples in `repos/atomics-examples`.
-4. Rust for Rustaceans (Jon Gjengset), later.
-5. Capstone: a project of the learner's choice in `projects/`.
+4. Capstone: a project of the learner's choice in `projects/`.
+5. Rust for Rustaceans (Jon Gjengset), later.
 
 Check `progress.txt` to know where the user is before suggesting next steps.
 
