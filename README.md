@@ -5,7 +5,7 @@ Local-first Rust learning workspace, driven by a small CLI and Claude Code as a 
 ## Quick start
 
 ```bash
-git clone <repository-url> rustlab
+git clone https://github.com/tzzed/rustlab.git
 cd rustlab
 bin/rustlab setup        # once, needs network (~5 min)
 ln -s "$PWD/bin/rustlab" /usr/local/bin/rustlab   # optional, use it from anywhere
@@ -53,3 +53,7 @@ That file, `progress.txt`, `rustlings/` and your code in `projects/` are ignored
 
 Learning materials, including [Rustlings](https://github.com/rust-lang/rustlings), are
 downloaded by `setup` and are not redistributed here.
+
+## License
+
+[MIT](LICENSE)
