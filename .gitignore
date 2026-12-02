@@ -1,0 +1,27 @@
+# Cloned references and built books (re-created by `bin/rustlab setup`)
+/repos/
+/books/
+
+# Cargo build output
+target/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local AI tooling state
+.remember/
+.qodo/
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+
+# Personal data and work
+/CLAUDE.local.md
+/progress.txt
+/rustlings/
+/projects/*
+!/projects/.gitkeep
